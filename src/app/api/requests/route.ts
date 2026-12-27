@@ -1,9 +1,9 @@
+import { connection } from "next/server";
 import { createRequest, listRequests } from "@/lib/queue/database";
 import { validateNewRequest } from "@/lib/queue/validation";
 
-export const runtime = "nodejs";
-
-export function GET() {
+export async function GET() {
+  await connection();
   return Response.json({ requests: listRequests() });
 }
 
