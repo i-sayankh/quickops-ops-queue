@@ -21,6 +21,8 @@
 # production
 /build
 /data/
+/AGENTS.md
+/DESIGN_NOTES.md
 
 # misc
 .DS_Store
