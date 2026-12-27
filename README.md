@@ -24,3 +24,7 @@ pnpm test
 ![QuickOps request queue](artifacts/queue-desktop.png)
 
 [Mobile queue screenshot](artifacts/queue-mobile.png) · [After assignment](artifacts/queue-assigned.png)
+
+---
+
+**Disclaimer:** No generative AI tools were used in the development of this project.
